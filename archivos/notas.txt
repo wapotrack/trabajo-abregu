@@ -1,0 +1,2 @@
+2026-04-15 09:00:00 | Bienvenidos al ciclo lectivo de TecnoArte Academia Digital.
+2026-05-01 11:30:00 | Recordar habilitar extension=gd en php.ini dentro de XAMPP para graficos PNG.

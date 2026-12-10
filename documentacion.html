@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Documentacion del Proyecto - TecnoArte</title>
+</head>
+<body>
+  <h1>Proyecto Integrador Web: TecnoArte - Academia y Taller Digital</h1>
+  <p><b>Documentacion Tecnica y Guia de Exposicion - Ciclo Lectivo 2026</b></p>
+
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr><td><b>Integrante 1:</b></td><td>[Completar Nombre y Apellido]</td></tr>
+    <tr><td><b>Integrante 2:</b></td><td>[Completar Nombre y Apellido]</td></tr>
+    <tr><td><b>Curso / Division:</b></td><td>[Completar Curso]</td></tr>
+    <tr><td><b>Entorno Local:</b></td><td>XAMPP (Apache, PHP con extension GD y MySQL)</td></tr>
+  </table>
+
+  <hr>
+
+  <h2>1. Tematica del Proyecto</h2>
+  <p><b>TecnoArte - Academia y Taller Digital</b> es un sitio web educativo que unifica los cuatro ejes trabajados en el ciclo lectivo: manejo de archivos de texto (.txt), base de datos MySQL, generacion de imagenes PNG con la libreria PHP GD y formularios HTML procesados en PHP.</p>
+
+  <h2>2. Estructura de Archivos</h2>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr>
+      <th>Archivo / Carpeta</th>
+      <th>Funcion Principal</th>
+    </tr>
+    <tr><td>index.html</td><td>Pagina principal con menu lateral (nav) e iframe (name="contenido").</td></tr>
+    <tr><td>sql/base_datos.sql</td><td>Creacion de la base tecnoarte, la tabla alumnos y 3 registros de ejemplo.</td></tr>
+    <tr><td>php/conexion.php</td><td>Conexion a MySQL (localhost, root, base tecnoarte) con mysqli_connect.</td></tr>
+    <tr><td>php/funciones.php</td><td>Contadores TXT, conversion de mes y validacion de alumnos.</td></tr>
+    <tr><td>php/inicio.php</td><td>Portada con contador de visitas (contadorV.txt) y fecha/hora con date() y strtotime().</td></tr>
+    <tr><td>php/alta_alumno.php</td><td>Formulario de alta con validacion en servidor, edad minima por curso, INSERT y respaldo en registros.txt.</td></tr>
+    <tr><td>php/listar_alumnos.php</td><td>Consulta SELECT mostrada en tabla con while y mysqli_fetch_array.</td></tr>
+    <tr><td>php/buscar_alumno.php</td><td>Busqueda individual por ID o DNI mediante radio buttons.</td></tr>
+    <tr><td>php/modificar_alumno.php</td><td>Edicion con session_start(), $_SESSION y consulta UPDATE.</td></tr>
+    <tr><td>php/borrar_alumno.php</td><td>Borrado de alumnos por ID mediante $_REQUEST['id_borrar'] y DELETE.</td></tr>
+    <tr><td>php/archivos.php</td><td>Lectura y escritura de contadorV.txt, contadorR.txt, registros.txt y notas.txt.</td></tr>
+    <tr><td>php/imagenes.php y generar_*.php</td><td>Patrones de lineas, circulos con sin/cos y credencial PNG con imagestring e imagestringup.</td></tr>
+    <tr><td>php/fechas.php</td><td>Calculo de segundos hasta una fecha, edad, dias vividos, segundos vividos y signo zodiacal.</td></tr>
+    <tr><td>php/pedidos.php y recibe_pedido.php</td><td>Formulario por metodo GET con text, radio, select y checkbox.</td></tr>
+    <tr><td>php/comparador.php</td><td>Calculo de precio promedio en 3 tiendas para Pen Drive, Teclado y Mouse.</td></tr>
+    <tr><td>php/acerca.php</td><td>Resumen del proyecto, tecnologias y desafios.</td></tr>
+  </table>
+
+  <h2>3. Funcionamiento del Sitio Web</h2>
+  <h3>Base de Datos (MySQL + PHP)</h3>
+  <ul>
+    <li><b>Nuevo Registro:</b> Valida campos vacios (empty, isset), correo, DNI de 8 digitos (is_numeric, strlen), telefono, contrasena segura con preg_match (minuscula, mayuscula, numero y caracter especial) y edad minima por curso (10 general, 11 Python, 12 PHP). Guarda numero de registro, fecha/hora y agrega una linea en registros.txt.</li>
+    <li><b>Listado y Busqueda:</b> Muestra los registros en tabla con mysqli_fetch_array dentro de un ciclo while y permite buscar por ID o DNI.</li>
+    <li><b>Modificacion y Borrado:</b> La edicion usa session_start() y $_SESSION para recordar el ID y ejecutar UPDATE. El borrado recibe $_REQUEST['id_borrar'] y ejecuta DELETE.</li>
+  </ul>
+
+  <h3>Archivos de Texto (.txt)</h3>
+  <ul>
+    <li>Contadores en contadorV.txt y contadorR.txt mediante file_exists, fopen, fread, filesize, fwrite y fclose.</li>
+    <li>Lectura linea por linea con fgets y trim dentro de un ciclo while para registros.txt y notas.txt.</li>
+  </ul>
+
+  <h3>Imagenes Dinamicas con PHP GD</h3>
+  <ul>
+    <li><b>Patrones de Lineas:</b> Solicita X1, Y1, X2, Y2 y desplazamientos dX1, dY1, dX2, dY2 con validaciones. Genera parabolas, abanicos, rejillas y relojes de arena usando imageline en un ciclo for.</li>
+    <li><b>Circulos Trigonometricos:</b> Usa function circulo($PMY, $PMX, $imagen, $radio1) con sin(), cos(), imageline y colores aleatorios con ImageColorAllocate y rand().</li>
+    <li><b>Credencial PNG:</b> Combina imageCreate, imagestring, imagestringup, imageline y circulo().</li>
+  </ul>
+
+  <h3>Formularios y Calculos</h3>
+  <ul>
+    <li><b>Fechas y Zodiaco:</b> Calcula segundos hasta una fecha elegida y, desde un input type="date", edad, dias vividos, segundos vividos y signo del zodiaco con date() y strtotime().</li>
+    <li><b>Pedidos por GET:</b> Envia por URL inputs text, radio, select y checkbox hacia recibe_pedido.php.</li>
+    <li><b>Comparador de Precios:</b> Calcula el promedio opcional de Pen Drive, Teclado y Mouse entre Tienda 1, Tienda 2 y Tienda 3.</li>
+  </ul>
+
+  <h2>4. Tecnologias Utilizadas</h2>
+  <ul>
+    <li><b>HTML:</b> Estructura de paginas, menu lateral con nav e iframe, tablas y controles de formulario.</li>
+    <li><b>PHP:</b> Logica en servidor, validaciones, sesiones, fechas, archivos TXT y graficos GD.</li>
+    <li><b>MySQL (mysqli):</b> Base de datos relacional con consultas INSERT, SELECT, UPDATE y DELETE.</li>
+    <li><b>Libreria PHP GD:</b> Creacion dinamica de imagenes PNG.</li>
+  </ul>
+
+  <h2>5. Principales Desafios Enfrentados</h2>
+  <ul>
+    <li>Integrar los cuatro ejes del ciclo lectivo en una misma tematica ordenada y simple de entender.</li>
+    <li>Habilitar extension=gd en php.ini dentro de XAMPP y usar intval() en las coordenadas para evitar errores al generar PNG.</li>
+    <li>Validar en servidor DNI de 8 digitos, contrasena con expresiones regulares y edad minima por curso.</li>
+    <li>Mantener el ID del alumno en $_SESSION durante el proceso de modificacion con UPDATE.</li>
+  </ul>
+
+  <h2>6. Instalacion en XAMPP y Defensa</h2>
+  <ol>
+    <li>Copiar la carpeta del proyecto dentro de C:\xampp\htdocs\.</li>
+    <li>Abrir XAMPP e iniciar Apache y MySQL.</li>
+    <li>En Config -&gt; PHP (php.ini) habilitar extension=gd y reiniciar Apache.</li>
+    <li>Entrar a http://localhost/phpmyadmin e importar sql/base_datos.sql.</li>
+    <li>Abrir http://localhost/trabajo%20abregu/index.html en el navegador.</li>
+  </ol>
+</body>
+</html>

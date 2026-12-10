@@ -1,0 +1,707 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] /Count 7 >>
+endobj
+4 0 obj
+<< /Length 9246 >>
+stream
+0.1 0.2 0.36 rg
+46.0 722.0 503.0 74.0 re f
+0.16 0.62 0.56 rg
+46.0 722.0 7.0 74.0 re f
+BT /F2 16.5 Tf 1 1 1 rg 64.0 768.0 Td (Gu\355a S\372per Simple: Proyecto TecnoArte) Tj ET
+BT /F1 10 Tf 0.85 0.91 0.97 rg 64.0 748.0 Td (Explicaci\363n f\341cil de entender de cada herramienta, funci\363n y archivo del sitio web) Tj ET
+BT /F1 8.8 Tf 0.65 0.9 0.87 rg 64.0 733.0 Td (Ideal para estudiar antes de la exposici\363n y responder cualquier pregunta sin enredarse) Tj ET
+0.92 0.95 0.99 rg
+46.0 682.0 503.0 22.0 re f
+0.15 0.39 0.92 rg
+46.0 682.0 4.0 22.0 re f
+BT /F2 12 Tf 0.1 0.27 0.72 rg 58.0 688.5 Td (PARTE 1: \277QU\311 ES CADA COSA? \(EXPLICADO CON EJEMPLOS DE LA VIDA REAL\)) Tj ET
+BT /F1 9.8 Tf 0.18 0.23 0.3 rg 46.0 672.0 Td (Antes de ver los archivos, pens\341 que un sitio web funciona como un local comercial: tiene el mostrador que ve la) Tj ET
+BT /F1 9.8 Tf 0.18 0.23 0.3 rg 46.0 658.5 Td (gente, un empleado atr\341s que hace las cuentas y un archivo donde se guardan las fichas.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 642.0 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 642.0 Td (HTML:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 96.9 642.0 Td (Es la hoja en blanco donde dibuj\341s la pantalla: pone t\355tulos, tablas, enlaces, cajitas para escribir,) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 629.4 Td (botones redondos \(radio\), casillas para tildar \(checkbox\) y listas desplegables \(select\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 614.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 614.8 Td (PHP:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 88.4 614.8 Td (Es el cerebro que trabaja atr\341s en el servidor. Recibe lo que escribi\363 la persona, revisa si falt\363 algo, hace) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 602.2 Td (cuentas, lee archivos y arma el HTML de respuesta.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 587.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 587.6 Td (MySQL \(Base de Datos\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 179.1 587.6 Td (Es un archivero gigante parecido a una planilla de Excel llamada alumnos. Todo lo) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 575.0 Td (que guard\341s ah\355 queda guardado para siempre aunque cierres el navegador.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 560.4 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 560.4 Td (Archivos .txt:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 126.6 560.4 Td (Son cuadernitos simples de texto \(como el Bloc de Notas\). Sirven para anotar un n\372mero de) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 547.8 Td (visitas, guardar avisos o dejar un rengl\363n por cada alumno inscripto.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 533.2 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 533.2 Td (Librer\355a GD:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 122.7 533.2 Td (Es un pincel autom\341tico que tiene PHP adentro. En vez de dibujar a mano en Paint, le dec\355s con) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 520.6 Td (n\372meros d\363nde empezar una l\355nea o un c\355rculo y PHP fabrica una imagen PNG real.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 506.0 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 506.0 Td (XAMPP:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 103.7 506.0 Td (Es el programa que hace que tu propia computadora funcione como servidor. Tiene dos botones) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 493.4 Td (importantes: Apache \(entiende PHP\) y MySQL \(maneja la base de datos\).) Tj ET
+0.92 0.95 0.99 rg
+46.0 452.8 503.0 22.0 re f
+0.15 0.39 0.92 rg
+46.0 452.8 4.0 22.0 re f
+BT /F2 12 Tf 0.1 0.27 0.72 rg 58.0 459.3 Td (PARTE 2: DICCIONARIO F\301CIL DE CADA FUNCI\323N QUE USAMOS EN PHP) Tj ET
+BT /F2 10.5 Tf 0.08 0.45 0.41 rg 46.0 440.8 Td (A\) Recibir datos y revisar si el usuario escribi\363 bien) Tj ET
+0.7 w 0.84 0.9 0.91 RG 46.0 436.8 m 549.0 436.8 l S
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 424.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 424.8 Td ($_POST:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 106.6 424.8 Td (Recibe datos enviados de forma oculta \(no se ven en la barra de direcciones\). Se usa en formularios) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 412.2 Td (con contrase\361a o muchos datos.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 397.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 397.6 Td ($_GET:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 99.8 397.6 Td (Recibe datos que viajan a la vista en la direcci\363n URL \(por ejemplo:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 385.0 Td (recibe_pedido.php?nombre=Juan&envio=Urgente\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 370.4 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 370.4 Td ($_REQUEST:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 126.9 370.4 Td (Es un comod\355n que recibe el dato tanto si vino por GET como por POST.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 355.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 355.8 Td (isset\($x\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 108.9 355.8 Td (Pregunta: \277lleg\363 este dato o se apret\363 este bot\363n? Responde verdadero o falso.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 341.2 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 341.2 Td (empty\($x\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 114.4 341.2 Td (Pregunta: \277esta cajita vino vac\355a? Sirve para frenar si el usuario no escribi\363 nada.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 326.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 326.6 Td (trim\($x\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 103.3 326.6 Td (Recorta los espacios en blanco que alguien haya dejado sin querer al principio o al final.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 312.0 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 312.0 Td (strlen\($x\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 111.9 312.0 Td (Cuenta cu\341ntas letras o n\372meros tiene un texto. Por ejemplo, revisamos que el DNI tenga largo 8.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 297.4 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 297.4 Td (is_numeric\($x\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 137.5 297.4 Td (Revisa si lo que escribieron es realmente un n\372mero \(sirve para edad, DNI, precios o) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 284.8 Td (coordenadas\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 270.2 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 270.2 Td (intval\($x\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 111.9 270.2 Td (Convierte un valor en n\372mero entero \(sin coma ni letras\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 255.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 255.6 Td (preg_match\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 128.8 255.6 Td (Busca si un texto cumple una regla: /[a-z]/ \(min\372scula\), /[A-Z]/ \(may\372scula\), /[0-9]/ \(n\372mero\),) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 243.0 Td (/[!@#$%&*?.+_:;=-]/ \(car\341cter especial\) o /@/ \(arroba del mail\).) Tj ET
+BT /F2 10.5 Tf 0.08 0.45 0.41 rg 46.0 226.4 Td (B\) Decisiones, repeticiones y piezas reutilizables) Tj ET
+0.7 w 0.84 0.9 0.91 RG 46.0 222.4 m 549.0 222.4 l S
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 210.4 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 210.4 Td (if / elseif / else:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 137.2 210.4 Td (Sirve para tomar decisiones: si pasa esto hac\351 una cosa, si pasa aquello hac\351 otra, y si no hac\351) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 197.8 Td (la \372ltima.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 183.2 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 183.2 Td (for:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 79.7 183.2 Td (Repite una acci\363n un n\372mero exacto de veces. Por ejemplo: dibujar 26 l\355neas o los 1440 puntos de un) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 170.6 Td (c\355rculo.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 156.0 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 156.0 Td (while:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 93.9 156.0 Td (Repite algo mientras queden elementos por leer: mientras haya filas en MySQL o renglones en un archivo) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 143.4 Td (.txt.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 128.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 128.8 Td (function y return:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 142.5 128.8 Td (Arman una receta con nombre \(por ejemplo validarAlumno\) para usarla en varios archivos sin) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 116.2 Td (repetir c\363digo; return devuelve el resultado.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 101.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 101.6 Td (include\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 108.9 101.6 Td (Inserta otro archivo PHP adentro del actual, como cuando incluimos conexion.php o funciones.php.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 87.0 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 87.0 Td (echo, die\(\) y exit\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 152.1 87.0 Td (echo imprime texto o HTML en pantalla; die\(\) muestra un mensaje de error y frena; exit\(\)) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 74.4 Td (termina el archivo en el acto.) Tj ET
+0.7 w 0.85 0.88 0.92 RG 46 34 m 549 34 l S
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 46 20 Td (TecnoArte - Gu\355a S\372per Simple de Cada Archivo y Funci\363n) Tj ET
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 494 20 Td (P\341gina 1 de 7) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 8974 >>
+stream
+BT /F2 10.5 Tf 0.08 0.45 0.41 rg 46.0 794.0 Td (C\) Sesiones \(recordar un dato entre pantallas\)) Tj ET
+0.7 w 0.84 0.9 0.91 RG 46.0 790.0 m 549.0 790.0 l S
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 778.0 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 778.0 Td (session_start\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 137.7 778.0 Td (Enciende la memoria del servidor para el usuario actual. Siempre se pone arriba de todo en el) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 765.4 Td (archivo.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 750.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 750.8 Td ($_SESSION['...']:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 144.6 750.8 Td (Guarda un dato \(como el ID del alumno a editar\) para que no se pierda cuando envi\341s el) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 738.2 Td (segundo formulario.) Tj ET
+BT /F2 10.5 Tf 0.08 0.45 0.41 rg 46.0 721.6 Td (D\) Base de datos MySQL \(mysqli\)) Tj ET
+0.7 w 0.84 0.9 0.91 RG 46.0 717.6 m 549.0 717.6 l S
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 705.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 705.6 Td (mysqli_connect\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 148.9 705.6 Td (Abre la conexi\363n con MySQL usando 4 datos: servidor \(localhost\), usuario \(root\), clave) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 693.0 Td (\(vac\355a\) y base \(tecnoarte\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 678.4 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 678.4 Td (mysqli_query\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 137.5 678.4 Td (Manda una orden SQL a la base: INSERT \(guardar\), SELECT \(buscar/leer\), UPDATE \(modificar\)) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 665.8 Td (o DELETE \(borrar\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 651.2 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 651.2 Td (mysqli_fetch_array\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 163.6 651.2 Td (Saca UNA fila del resultado para leer cada columna por su nombre, como) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 638.6 Td ($myrow['nombre'] o $myrow['dni'].) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 624.0 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 624.0 Td (mysqli_error\(\) y mysqli_close\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 212.6 624.0 Td (mysqli_error\(\) dice qu\351 fall\363 en la consulta y mysqli_close\(\) cierra la conexi\363n) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 611.4 Td (cuando terminamos.) Tj ET
+BT /F2 10.5 Tf 0.08 0.45 0.41 rg 46.0 594.8 Td (E\) Archivos de texto \(.txt\)) Tj ET
+0.7 w 0.84 0.9 0.91 RG 46.0 590.8 m 549.0 590.8 l S
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 578.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 578.8 Td (file_exists\(\) y file_put_contents\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 221.7 578.8 Td (file_exists\(\) revisa si el archivo ya est\341 creado; file_put_contents\(\) lo crea) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 566.2 Td (r\341pido con un valor inicial \(por ejemplo 0\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 551.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 551.6 Td (fopen\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 100.2 551.6 Td (Abre el archivo eligiendo el modo: 'r' \(solo leer\), 'w' \(borrar lo viejo y escribir nuevo\) o 'a' \(agregar un) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 539.0 Td (rengl\363n al final sin borrar lo anterior\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 524.4 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 524.4 Td (fread\(\) y filesize\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 149.7 524.4 Td (filesize\(\) mide cu\341nto pesa el archivo y fread\(\) lee todo su texto de una sola vez.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 509.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 509.8 Td (fgets\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 97.5 509.8 Td (Lee un solo rengl\363n por vez. Dentro de un while recorre el archivo desde el primer rengl\363n hasta el \372ltimo.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 495.2 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 495.2 Td (fwrite\(\) y fclose\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 146.9 495.2 Td (fwrite\(\) escribe texto dentro del archivo abierto y fclose\(\) lo cierra para que quede guardado.) Tj ET
+BT /F2 10.5 Tf 0.08 0.45 0.41 rg 46.0 478.6 Td (F\) Fechas e im\341genes PNG con librer\355a GD) Tj ET
+0.7 w 0.84 0.9 0.91 RG 46.0 474.6 m 549.0 474.6 l S
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 462.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 462.6 Td (date\(\) y strtotime\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 152.6 462.6 Td (date\(\) devuelve la fecha/hora actual \(por ejemplo 2026-12-09 22:30:00\). strtotime\(\) convierte) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 450.0 Td (una fecha en segundos para poder restar dos fechas y sacar d\355as o segundos de diferencia.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 435.4 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 435.4 Td (imageCreate\(\) e imageColorAllocate\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 241.7 435.4 Td (imageCreate\(ancho, alto\) crea el lienzo vac\355o. imageColorAllocate\(img,) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 422.8 Td (R, G, B\) crea un color mezclando Rojo, Verde y Azul; el PRIMER color creado pinta todo el fondo.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 408.2 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 408.2 Td (imageline\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 120.4 408.2 Td (Dibuja una l\355nea recta desde el punto \(x1, y1\) hasta \(x2, y2\). Si ambos puntos son iguales, pinta un) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 395.6 Td (solo puntito \(as\355 dibujamos los c\355rculos\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 381.0 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 381.0 Td (imagestring\(\) e imagestringup\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 212.6 381.0 Td (Escriben texto encima de la imagen: imagestring lo escribe horizontal y) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 368.4 Td (imagestringup lo escribe vertical \(de abajo hacia arriba\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 353.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 353.8 Td (sin\(\), cos\(\) y rand\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 155.6 353.8 Td (sin\(\) y cos\(\) calculan la posici\363n X e Y de cada punto alrededor de un c\355rculo; rand\(0, 200\)) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 341.2 Td (saca un n\372mero al azar para variar los colores.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 326.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 326.6 Td (imageInterlace\(\), header\(\), imagePNG\(\), imagedestroy\(\):) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 323.3 326.6 Td (header\('Content-type: image/png'\) le avisa al) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 314.0 Td (navegador que viene una imagen; imagePNG\(\) la manda; imagedestroy\(\) limpia la memoria.) Tj ET
+0.92 0.95 0.99 rg
+46.0 273.4 503.0 22.0 re f
+0.15 0.39 0.92 rg
+46.0 273.4 4.0 22.0 re f
+BT /F2 12 Tf 0.1 0.27 0.72 rg 58.0 279.9 Td (PARTE 3: EXPLICACI\323N SIMPLE DE CADA ARCHIVO DEL PROYECTO) Tj ET
+BT /F1 9.8 Tf 0.18 0.23 0.3 rg 46.0 263.4 Td (Ac\341 est\341 explicado uno por uno cada uno de los archivos de la carpeta del proyecto. Si el profesor abre cualquiera) Tj ET
+BT /F1 9.8 Tf 0.18 0.23 0.3 rg 46.0 249.9 Td (de estos archivos y te pregunta qu\351 hace, ten\351s la respuesta directa.) Tj ET
+0.99 0.995 1 rg
+46.0 97.8 503.0 135.6 re f
+0.15 0.24 0.38 rg
+46.0 213.4 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 97.8 503.0 135.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 219.9 Td (1. index.html \(La portada principal con el men\372\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 201.4 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 201.4 Td (Es la puerta de entrada del sitio. Divide la pantalla en dos: a la izquierda muestra el men\372 con todos) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 189.2 Td (los enlaces y a la derecha muestra cada p\341gina adentro de un marco.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 175.0 Td (1\) Arma una tabla HTML de dos columnas: arriba el t\355tulo TecnoArte, a la izquierda el men\372 <nav> y a la derecha) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 162.8 Td (el <iframe name='contenido'>.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 150.6 Td (2\) Cada enlace tiene target='contenido', lo que significa: cuando hac\351s clic ac\341, abr\355 esa p\341gina adentro del) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 138.4 Td (cuadro de la derecha sin borrar el men\372.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 126.2 Td (3\) Al entrar, el iframe carga autom\341ticamente php/inicio.php.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 112.0 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 112.0 Td (HTML puro: table, tr, td, nav, a \(con target='contenido'\), hr e iframe.) Tj ET
+0.7 w 0.85 0.88 0.92 RG 46 34 m 549 34 l S
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 46 20 Td (TecnoArte - Gu\355a S\372per Simple de Cada Archivo y Funci\363n) Tj ET
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 494 20 Td (P\341gina 2 de 7) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 7588 >>
+stream
+0.99 0.995 1 rg
+46.0 660.4 503.0 135.6 re f
+0.15 0.24 0.38 rg
+46.0 776.0 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 660.4 503.0 135.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 782.5 Td (2. sql/base_datos.sql \(El plano de la base de datos\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 764.0 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 764.0 Td (Es el archivo que import\341s una sola vez en phpMyAdmin para crear la base de datos y la tabla) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 751.8 Td (donde se guardan los alumnos.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 737.6 Td (1\) Crea la base de datos llamada tecnoarte \(si todav\355a no existe\) y la selecciona con USE tecnoarte.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 725.4 Td (2\) Crea la tabla alumnos con 10 columnas: id_alumno \(n\372mero autom\341tico \372nico\), num_registro, nombre, correo,) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 713.2 Td (edad, dni, telefono, clave, curso y fecha_registro.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 701.0 Td (3\) Agrega 3 alumnos de ejemplo con INSERT INTO para que la tabla ya tenga datos apenas abr\355s el sitio.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 686.8 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 686.8 Td (SQL: CREATE DATABASE, USE, CREATE TABLE \(AUTO_INCREMENT, PRIMARY KEY\) e INSERT) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 58.0 674.6 Td (INTO.) Tj ET
+0.99 0.995 1 rg
+46.0 515.8 503.0 135.6 re f
+0.15 0.24 0.38 rg
+46.0 631.4 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 515.8 503.0 135.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 637.9 Td (3. archivos/contadorV.txt, contadorR.txt, registros.txt y notas.txt) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 619.4 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 619.4 Td (Son los 4 archivos de texto donde el sitio guarda datos sin usar la base de datos.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 605.2 Td (1\) contadorV.txt guarda un solo n\372mero: cu\341ntas veces alguien entr\363 a la p\341gina de Inicio.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 593.0 Td (2\) contadorR.txt guarda el \372ltimo n\372mero de registro entregado a un alumno nuevo \(empieza en 3 porque ya hay 3) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 580.8 Td (alumnos cargados en SQL\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 568.6 Td (3\) registros.txt guarda un rengl\363n de respaldo cada vez que se inscribe un alumno nuevo \(n\372mero, fecha, nombre,) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 556.4 Td (DNI y curso\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 544.2 Td (4\) notas.txt guarda los avisos o notas que los usuarios agregan desde la secci\363n Archivos TXT.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 530.0 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 530.0 Td (Texto plano le\355do y escrito desde PHP con fopen, fread, fgets, fwrite y fclose.) Tj ET
+0.99 0.995 1 rg
+46.0 383.4 503.0 123.4 re f
+0.15 0.24 0.38 rg
+46.0 486.8 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 383.4 503.0 123.4 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 493.3 Td (4. php/conexion.php \(La llave de entrada a MySQL\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 474.8 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 474.8 Td (Conecta cualquier p\341gina PHP con la base de datos tecnoarte para no tener que repetir los datos de) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 462.6 Td (conexi\363n en todos lados.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 448.4 Td (1\) Guarda en 4 variables los datos de XAMPP: servidor 'localhost', usuario 'root', contrase\361a vac\355a '' y base) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 436.2 Td ('tecnoarte'.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 424.0 Td (2\) Llama a mysqli_connect\(\) y guarda la conexi\363n abierta en la variable $conexion.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 411.8 Td (3\) Si MySQL est\341 apagado o falta importar el SQL, corta y avisa 'Problemas en la conexion' usando die\(\).) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 397.6 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 397.6 Td (Variables PHP, mysqli_connect\(\) y die\(\).) Tj ET
+0.99 0.995 1 rg
+46.0 214.4 503.0 160.0 re f
+0.15 0.24 0.38 rg
+46.0 354.4 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 214.4 503.0 160.0 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 360.9 Td (5. php/funciones.php \(La caja de herramientas compartida\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 342.4 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 342.4 Td (Guarda las funciones que se usan en varios archivos para no escribir el mismo c\363digo dos veces.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 328.2 Td (1\) contadorVisitas\(\) y siguienteNumeroRegistro\(\): abren su archivo .txt, leen el n\372mero que hab\355a, le suman 1,) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 316.0 Td (guardan el n\372mero nuevo y lo devuelven.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 303.8 Td (2\) leerContador\(\): solo lee el n\372mero de un archivo .txt sin sumarle nada \(para mostrarlo en Archivos TXT\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 291.6 Td (3\) nombreMes\($num\): recibe un n\372mero del 1 al 12 y devuelve el nombre del mes en espa\361ol usando if / elseif.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 279.4 Td (4\) validarAlumno\(...\): revisa todos los campos del alumno \(vac\355os, correo con @ y punto, edad m\355nima 10/11/12) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 267.2 Td (seg\372n el curso, DNI de 8 d\355gitos, tel\351fono y contrase\361a con min\372scula, may\372scula, n\372mero y s\355mbolo\) y) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 255.0 Td (devuelve los errores en texto.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 240.8 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 240.8 Td (function, return, file_exists, file_put_contents, fopen, fread, filesize, fwrite, fclose, intval, empty, strlen,) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 58.0 228.6 Td (is_numeric y preg_match.) Tj ET
+0.99 0.995 1 rg
+46.0 69.8 503.0 135.6 re f
+0.15 0.24 0.38 rg
+46.0 185.4 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 69.8 503.0 135.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 191.9 Td (6. php/inicio.php \(La pantalla de bienvenida\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 173.4 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 173.4 Td (Es la primera pantalla que ves a la derecha del men\372. Muestra el contador de visitas, la fecha/hora) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 161.2 Td (actual y accesos r\341pidos a todo el sitio.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 147.0 Td (1\) Incluye funciones.php y ejecuta contadorVisitas\(\), lo que suma 1 visita en contadorV.txt cada vez que abr\355s) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 134.8 Td (Inicio.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 122.6 Td (2\) Obtiene la fecha y hora actual con date\('Y-m-d H:i:s'\), la pasa a segundos con strtotime\(\) y separa d\355a, mes,) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 110.4 Td (a\361o y hora.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 98.2 Td (3\) Muestra esos datos ordenados en una tabla HTML y debajo lista los enlaces a cada m\363dulo.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 84.0 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 84.0 Td (include, contadorVisitas, date, strtotime, intval, nombreMes y tabla HTML.) Tj ET
+0.7 w 0.85 0.88 0.92 RG 46 34 m 549 34 l S
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 46 20 Td (TecnoArte - Gu\355a S\372per Simple de Cada Archivo y Funci\363n) Tj ET
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 494 20 Td (P\341gina 3 de 7) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 6669 >>
+stream
+0.99 0.995 1 rg
+46.0 611.6 503.0 184.4 re f
+0.15 0.24 0.38 rg
+46.0 776.0 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 611.6 503.0 184.4 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 782.5 Td (7. php/alta_alumno.php \(Formulario para inscribir un alumno nuevo\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 764.0 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 764.0 Td (Muestra el formulario de inscripci\363n, valida que todo est\351 bien escrito y guarda el alumno tanto en) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 751.8 Td (MySQL como en registros.txt.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 737.6 Td (1\) Cuando se aprieta 'Registrar Alumno' \(isset\($_POST['enviar']\)\), limpia los textos con trim\(\) y llama a) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 725.4 Td (validarAlumno\(\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 713.2 Td (2\) Si hay alg\372n error, lo muestra en pantalla sin guardar nada y deja escrito lo que el usuario ya hab\355a) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 701.0 Td (completado.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 688.8 Td (3\) Si est\341 todo perfecto, conecta a MySQL, pide el pr\363ximo n\372mero a siguienteNumeroRegistro\(\), saca la) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 676.6 Td (fecha/hora actual con date\(\) y ejecuta un INSERT INTO alumnos.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 664.4 Td (4\) Al final abre registros.txt en modo 'a' \(agregar al final\), escribe el resumen del alumno y muestra un mensaje de) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 652.2 Td (\351xito.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 638.0 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 638.0 Td ($_POST, isset, trim, validarAlumno, include, siguienteNumeroRegistro, date, mysqli_query \(INSERT\),) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 58.0 625.8 Td (fopen\('a'\), fwrite y fclose.) Tj ET
+0.99 0.995 1 rg
+46.0 467.0 503.0 135.6 re f
+0.15 0.24 0.38 rg
+46.0 582.6 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 467.0 503.0 135.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 589.1 Td (8. php/listar_alumnos.php \(Tabla con todos los alumnos guardados\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 570.6 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 570.6 Td (Consulta todos los alumnos de la base de datos y arma una tabla HTML fila por fila.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 556.4 Td (1\) Incluye conexion.php y ejecuta la consulta SELECT * FROM alumnos.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 544.2 Td (2\) Usa un ciclo while \($myrow = mysqli_fetch_array\($registros\)\) que se repite una vez por cada alumno) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 532.0 Td (encontrado.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 519.8 Td (3\) En cada vuelta dibuja una fila <tr> con sus columnas y agrega dos enlaces al final: Editar \(manda el ID a) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 507.6 Td (modificar_alumno.php\) y Borrar \(manda el ID a borrar_alumno.php\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 495.4 Td (4\) Cuando termina de recorrer todos los alumnos, cierra MySQL con mysqli_close\(\).) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 481.2 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 481.2 Td (include, mysqli_query \(SELECT\), while, mysqli_fetch_array, mysqli_close y tabla HTML.) Tj ET
+0.99 0.995 1 rg
+46.0 310.2 503.0 147.8 re f
+0.15 0.24 0.38 rg
+46.0 438.0 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 310.2 503.0 147.8 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 444.5 Td (9. php/buscar_alumno.php \(Buscador individual por ID o DNI\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 426.0 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 426.0 Td (Permite encontrar un solo alumno escribiendo su ID o su DNI.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 411.8 Td (1\) Muestra dos botones redondos \(radio\) para elegir si busc\341s por ID o por DNI, y una cajita para escribir el) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 399.6 Td (n\372mero.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 387.4 Td (2\) Al apretar Buscar, revisa que no est\351 vac\355o y que sea num\351rico.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 375.2 Td (3\) Arma la consulta SELECT con WHERE id_alumno=... o WHERE dni=... seg\372n el radio elegido.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 363.0 Td (4\) Si lo encuentra, muestra todos sus datos en una tabla y ofrece enlaces directos para Modificar, Borrar o Ver su) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 350.8 Td (Credencial PNG.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 336.6 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 336.6 Td ($_POST, radio buttons, isset, empty, is_numeric, mysqli_query \(SELECT con WHERE\) y) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 58.0 324.4 Td (mysqli_fetch_array.) Tj ET
+0.99 0.995 1 rg
+46.0 141.2 503.0 160.0 re f
+0.15 0.24 0.38 rg
+46.0 281.2 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 141.2 503.0 160.0 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 287.7 Td (10. php/modificar_alumno.php \(Editar datos usando Sesiones\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 269.2 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 269.2 Td (Permite cambiar los datos de un alumno ya cargado en dos pasos, recordando qu\351 alumno elegiste) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 257.0 Td (gracias a $_SESSION.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 242.8 Td (1\) Arranca con session_start\(\) en la primera l\355nea para activar la memoria de sesi\363n.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 230.6 Td (2\) Paso 1: ingres\341s un ID \(o lleg\341s desde el bot\363n Editar de la tabla\). Busca ese alumno en MySQL, guarda su ID) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 218.4 Td (en $_SESSION['id_alumno_mod'] y rellena el formulario con sus datos actuales.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 206.2 Td (3\) Paso 2: edit\341s lo que quieras y apret\341s 'Guardar Cambios'. Valida de nuevo todos los campos con) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 194.0 Td (validarAlumno\(\), recupera el ID guardado en $_SESSION y ejecuta UPDATE alumnos SET ... WHERE) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 181.8 Td (id_alumno=...) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 167.6 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 167.6 Td (session_start, $_SESSION, $_REQUEST, $_POST, validarAlumno, mysqli_query \(SELECT y) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 58.0 155.4 Td (UPDATE\).) Tj ET
+0.7 w 0.85 0.88 0.92 RG 46 34 m 549 34 l S
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 46 20 Td (TecnoArte - Gu\355a S\372per Simple de Cada Archivo y Funci\363n) Tj ET
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 494 20 Td (P\341gina 4 de 7) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 6855 >>
+stream
+0.99 0.995 1 rg
+46.0 684.8 503.0 111.2 re f
+0.15 0.24 0.38 rg
+46.0 776.0 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 684.8 503.0 111.2 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 782.5 Td (11. php/borrar_alumno.php \(Eliminar un alumno por ID\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 764.0 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 764.0 Td (Borra un alumno de la base de datos usando su n\372mero de ID.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 749.8 Td (1\) Recibe id_borrar mediante $_REQUEST['id_borrar'], as\355 funciona igual tanto si escrib\355s el ID en el formulario) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 737.6 Td (como si hac\351s clic en Borrar desde la tabla.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 725.4 Td (2\) Revisa que el ID sea num\351rico y primero hace un SELECT para confirmar que ese alumno realmente exista.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 713.2 Td (3\) Si existe, ejecuta DELETE FROM alumnos WHERE id_alumno=... y confirma el borrado con su nombre.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 699.0 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 699.0 Td ($_REQUEST, isset, empty, is_numeric, intval, mysqli_query \(SELECT y DELETE\) y mysqli_close.) Tj ET
+0.99 0.995 1 rg
+46.0 540.2 503.0 135.6 re f
+0.15 0.24 0.38 rg
+46.0 655.8 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 540.2 503.0 135.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 662.3 Td (12. php/archivos.php \(Lector y escritor de archivos TXT\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 643.8 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 643.8 Td (Muestra todo el trabajo con archivos de texto en una sola pantalla: contadores, tablero de notas e) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 631.6 Td (historial.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 617.4 Td (1\) Muestra los valores actuales de contadorV.txt y contadorR.txt llamando a leerContador\(\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 605.2 Td (2\) Tiene un formulario para escribir una nota nueva; si tiene al menos 4 letras la agrega al final de notas.txt con) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 593.0 Td (fecha y hora usando fopen\('a'\) y fwrite\(\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 580.8 Td (3\) Debajo abre notas.txt y registros.txt en modo 'r' y los lee rengl\363n por rengl\363n usando while \(\($linea =) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 568.6 Td (fgets\($archivo\)\) !== false\), mostrando cada l\355nea en pantalla.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 554.4 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 554.4 Td (leerContador, isset, empty, strlen, date, fopen\('a'/'r'\), fwrite, fgets, trim, while y fclose.) Tj ET
+0.99 0.995 1 rg
+46.0 371.2 503.0 160.0 re f
+0.15 0.24 0.38 rg
+46.0 511.2 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 371.2 503.0 160.0 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 517.7 Td (13. php/imagenes.php \(Taller visual de gr\341ficos GD\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 499.2 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 499.2 Td (Es la pantalla con los 3 formularios de dibujo GD. Valida los n\372meros que escrib\355s y muestra las) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 487.0 Td (im\341genes generadas adentro de etiquetas <img>.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 472.8 Td (1\) Secci\363n 1 \(Patrones de l\355neas\): pide X1, Y1, X2, Y2, los 4 desplazamientos, cantidad de l\355neas y si quer\351s) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 460.6 Td (cruce de rejilla. Trae 4 enlaces r\341pidos \(Par\341bola, Abanico, Rejilla y Reloj de Arena\). Revisa que ning\372n campo) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 448.4 Td (est\351 vac\355o ni fuera de rango antes de mostrar la imagen.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 436.2 Td (2\) Secci\363n 2 \(C\355rculos\): pide centro X, centro Y, radio inicial, cantidad de c\355rculos y cu\341nto crece el radio en) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 424.0 Td (cada vuelta.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 411.8 Td (3\) Secci\363n 3 \(Credencial PNG\): pide Nombre, DNI y Curso \(si ven\355s desde Buscar Alumno con ?id_alumno=...,) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 399.6 Td (los llena solo desde MySQL\) y muestra la tarjeta PNG.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 385.4 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 385.4 Td ($_GET, isset, is_numeric, intval, enlaces GET de ejemplo, mysqli_query opcional y etiquetas <img>.) Tj ET
+0.99 0.995 1 rg
+46.0 165.6 503.0 196.6 re f
+0.15 0.24 0.38 rg
+46.0 342.2 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 165.6 503.0 196.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 348.7 Td (14. php/generar_patron.php \(El dibujante de l\355neas PNG\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 330.2 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 330.2 Td (No muestra HTML: fabrica directamente una imagen PNG de 420x420 p\355xeles con l\355neas repetidas) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 318.0 Td (que se van corriendo.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 303.8 Td (1\) Recibe por $_GET las coordenadas iniciales \(X1, Y1, X2, Y2\), los desplazamientos \(dX1, dY1, dX2, dY2\) y la) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 291.6 Td (cantidad de l\355neas. Si falta algo o no es n\372mero, escribe un aviso de error sobre la imagen.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 279.4 Td (2\) Crea el lienzo con imageCreate\(420, 420\) y prepara los colores \(fondo gris claro, primera l\355nea roja y las) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 267.2 Td (dem\341s azules\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 255.0 Td (3\) Hace un ciclo for que dibuja una l\355nea con imageline\(\) y despu\351s le suma los desplazamientos \($x1 = $x1 +) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 242.8 Td ($dx1, etc.\) para que la siguiente l\355nea salga corrida y arme efectos como par\341bolas o abanicos. Si 'cruzar' vale 1,) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 230.6 Td (dibuja tambi\351n la l\355nea invertida para formar una rejilla.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 218.4 Td (4\) Avisa al navegador con header\('Content-type: image/png'\), entrega la foto con imagePNG\(\) y limpia memoria) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 206.2 Td (con imagedestroy\(\).) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 192.0 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 192.0 Td (imageCreate, imageColorAllocate, imageline, imagestring, for, intval, imageInterlace, header,) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 58.0 179.8 Td (imagePNG, imagedestroy y exit.) Tj ET
+0.7 w 0.85 0.88 0.92 RG 46 34 m 549 34 l S
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 46 20 Td (TecnoArte - Gu\355a S\372per Simple de Cada Archivo y Funci\363n) Tj ET
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 494 20 Td (P\341gina 5 de 7) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 6855 >>
+stream
+0.99 0.995 1 rg
+46.0 636.0 503.0 160.0 re f
+0.15 0.24 0.38 rg
+46.0 776.0 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 636.0 503.0 160.0 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 782.5 Td (15. php/generar_circulos.php \(El dibujante de c\355rculos con seno y coseno\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 764.0 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 764.0 Td (Fabrica una imagen PNG de 420x420 p\355xeles con varios c\355rculos conc\351ntricos de colores al azar.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 749.8 Td (1\) Define la funci\363n circulo\($PMY, $PMX, $imagen, $radio1\) vista en clase: elige un color al azar con rand\(0, 200\)) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 737.6 Td (y recorre un for de 0 a 1440.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 725.4 Td (2\) En cada vuelta calcula un punto del borde del c\355rculo con sin\($ang\) * $radio1 + $PMX y cos\($ang\) * $radio1 +) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 713.2 Td ($PMY, lo pasa a entero con intval\(\) y pinta ese punto con imageline\($imagen, $x, $y, $x, $y, $color\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 701.0 Td (3\) Dibuja dos ejes grises en el centro y usa otro ciclo for para llamar a circulo\(\) varias veces aumentando el radio) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 688.8 Td (en cada vuelta.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 676.6 Td (4\) Env\355a la imagen PNG terminada al navegador.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 662.4 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 662.4 Td (function circulo, ImageColorAllocate, rand, for, sin, cos, intval, imageline, imagestring, header,) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 58.0 650.2 Td (imagePNG e imagedestroy.) Tj ET
+0.99 0.995 1 rg
+46.0 467.0 503.0 160.0 re f
+0.15 0.24 0.38 rg
+46.0 607.0 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 467.0 503.0 160.0 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 613.5 Td (16. php/generar_credencial.php \(El dibujante de credenciales de alumno\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 595.0 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 595.0 Td (Crea una tarjeta PNG de 460x220 p\355xeles con los datos del alumno, texto horizontal, texto vertical y) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 582.8 Td (c\355rculos decorativos.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 568.6 Td (1\) Recibe nombre, dni y curso por $_GET y obtiene la fecha de hoy con date\('d/m/Y'\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 556.4 Td (2\) Crea la imagen con imageCreate\(460, 220\), pinta la barra azul superior y la barra lateral izquierda dibujando) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 544.2 Td (muchas l\355neas pegadas con ciclos for + imageline\(\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 532.0 Td (3\) Escribe el t\355tulo y los datos del alumno en horizontal con imagestring\(\), y escribe 'ACADEMIA DIGITAL' en) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 519.8 Td (vertical sobre la barra izquierda con imagestringup\(\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 507.6 Td (4\) Dibuja 3 c\355rculos decorativos en la esquina derecha llamando a circulo\(\) y devuelve el PNG.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 493.4 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 493.4 Td (imageCreate, imageColorAllocate, imageline, imagestring, imagestringup, circulo, date, header,) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 58.0 481.2 Td (imagePNG e imagedestroy.) Tj ET
+0.99 0.995 1 rg
+46.0 310.2 503.0 147.8 re f
+0.15 0.24 0.38 rg
+46.0 438.0 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 310.2 503.0 147.8 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 444.5 Td (17. php/fechas.php \(C\341lculo de fechas, edad y signo del zod\355aco\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 426.0 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 426.0 Td (Tiene dos calculadoras hechas con date\(\) y strtotime\(\): una mide cu\341ntos segundos faltan/pasaron) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 413.8 Td (hasta una fecha y la otra calcula tu edad y tu signo.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 399.6 Td (1\) Calculadora 1: ingres\341s d\355a, eleg\355s el mes en un <select> armado con un ciclo for \(1 al 12\) y escrib\355s el a\361o.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 387.4 Td (Valida que el d\355a exista en ese mes, pasa la fecha elegida y la de hoy a segundos con strtotime\(\) y los resta para) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 375.2 Td (mostrar segundos y d\355as de diferencia.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 363.0 Td (2\) Calculadora 2: eleg\355s tu fecha de nacimiento con <input type='date'>. Calcula tu edad exacta \(restando 1 si) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 350.8 Td (todav\355a no cumpliste a\361os este a\361o\), los d\355as vividos \(dividiendo segundos por 86400\) y tu signo del zod\355aco) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 338.6 Td (con la funci\363n obtenerSigno\($dia, $mes\).) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 324.4 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 324.4 Td (date, strtotime, intval, for, if/elseif, input type='date', select y funciones obtenerSigno y nombreMes.) Tj ET
+0.99 0.995 1 rg
+46.0 165.6 503.0 135.6 re f
+0.15 0.24 0.38 rg
+46.0 281.2 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 165.6 503.0 135.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 287.7 Td (18. php/pedidos.php \(Formulario de env\355o y combo por m\351todo GET\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 269.2 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 269.2 Td (Es un formulario HTML puro que junta todos los tipos de controles vistos en clase y manda los) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 257.0 Td (datos por la URL.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 242.8 Td (1\) Usa <form action='recibe_pedido.php' method='get'> para demostrar c\363mo viajan los datos visibles en la barra) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 230.6 Td (de direcciones.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 218.4 Td (2\) Incluye 3 cajas de texto \(Nombre, Direcci\363n, Email\), 2 grupos de radio \(G\351nero y Tama\361o del combo Mega) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 206.2 Td (Cuarto Osvaldo Ramirez\), 2 listas select \(Forma de env\355o y Gaseosa\) y 7 checkboxes \(Factura + Ketchup,) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 194.0 Td (Mostaza, Cebolla, Queso, Lechuga y Tomate\).) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 179.8 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 179.8 Td (HTML puro: form \(method='get'\), input text, radio, checkbox, select, option, submit y reset.) Tj ET
+0.7 w 0.85 0.88 0.92 RG 46 34 m 549 34 l S
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 46 20 Td (TecnoArte - Gu\355a S\372per Simple de Cada Archivo y Funci\363n) Tj ET
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 494 20 Td (P\341gina 6 de 7) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 7344 >>
+stream
+0.99 0.995 1 rg
+46.0 660.4 503.0 135.6 re f
+0.15 0.24 0.38 rg
+46.0 776.0 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 660.4 503.0 135.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 782.5 Td (19. php/recibe_pedido.php \(Pantalla que recibe y muestra el pedido GET\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 764.0 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 764.0 Td (Atrapa todos los datos que mand\363 pedidos.php por la URL, los revisa y muestra el comprobante en) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 751.8 Td (una tabla.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 737.6 Td (1\) Lee cada campo desde $_GET[...] usando isset\(\) y trim\(\).) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 725.4 Td (2\) Para cada checkbox de aderezo pregunta if \(isset\($_GET['ketchup']\)\) y va juntando los nombres tildados en la) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 713.2 Td (variable $aderezos; si no tildaron ninguno pone 'Ninguno'.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 701.0 Td (3\) Revisa que nombre, direcci\363n y email est\351n completos y v\341lidos; si est\341 todo bien muestra el resumen en una) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 688.8 Td (tabla HTML.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 674.6 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 674.6 Td ($_GET, isset, empty, trim, preg_match y tabla HTML.) Tj ET
+0.99 0.995 1 rg
+46.0 515.8 503.0 135.6 re f
+0.15 0.24 0.38 rg
+46.0 631.4 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 515.8 503.0 135.6 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 637.9 Td (20. php/comparador.php \(Promedio de precios en 3 tiendas\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 619.4 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 619.4 Td (Permite anotar precios opcionales de Pen Drive, Teclado y Mouse en Tienda 1, Tienda 2 y Tienda 3) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 607.2 Td (y saca el promedio de cada producto.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 593.0 Td (1\) Como los precios son opcionales, pod\351s dejar tiendas vac\355as. La funci\363n validarPrecio\(\) solo frena si) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 580.8 Td (escribiste letras o un n\372mero negativo.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 568.6 Td (2\) La funci\363n calcularPromedio\($p1, $p2, $p3\) suma \372nicamente los precios que s\355 fueron cargados, cuenta) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 556.4 Td (cu\341ntas tiendas se completaron \($cant\) y divide $suma / $cant.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 544.2 Td (3\) Si no cargaste ning\372n precio para un producto, muestra 'Sin precios ingresados'.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 530.0 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 530.0 Td ($_POST, isset, trim, is_numeric, funciones validarPrecio y calcularPromedio, y tabla HTML.) Tj ET
+0.99 0.995 1 rg
+46.0 407.8 503.0 99.0 re f
+0.15 0.24 0.38 rg
+46.0 486.8 503.0 20.0 re f
+0.8 0.85 0.91 RG
+46.0 407.8 503.0 99.0 re S
+BT /F2 10 Tf 1 1 1 rg 58.0 493.3 Td (21. php/acerca.php \(Ficha resumen del proyecto\)) Tj ET
+BT /F2 9.2 Tf 0.1 0.27 0.72 rg 58.0 474.8 Td (Para qu\351 sirve:) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 129.9 474.8 Td (Es una p\341gina informativa HTML simple que resume la tem\341tica, las tecnolog\355as y los desaf\355os) Tj ET
+BT /F1 9.2 Tf 0.14 0.19 0.27 rg 58.0 462.6 Td (del proyecto para tenerlos a mano durante la presentaci\363n.) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 448.4 Td (1\) No procesa formularios ni base de datos: simplemente organiza con t\355tulos y listas los puntos pedidos para la) Tj ET
+BT /F1 9.2 Tf 0.22 0.27 0.35 rg 66.0 436.2 Td (exposici\363n.) Tj ET
+BT /F2 8.8 Tf 0.08 0.45 0.41 rg 58.0 422.0 Td (Qu\351 usa adentro:) Tj ET
+BT /F1 8.8 Tf 0.3 0.36 0.44 rg 134.8 422.0 Td (HTML puro: h2, h3, p, ul y li.) Tj ET
+0.92 0.95 0.99 rg
+46.0 372.8 503.0 22.0 re f
+0.15 0.39 0.92 rg
+46.0 372.8 4.0 22.0 re f
+BT /F2 12 Tf 0.1 0.27 0.72 rg 58.0 379.3 Td (PARTE 4: MACHETE R\301PIDO PARA RESPONDER EN LA DEFENSA) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 362.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 362.8 Td (Si preguntan: \277C\363mo funciona generar_patron.php?:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 304.5 362.8 Td (Le pas\341s dos puntos \(X1, Y1\) y \(X2, Y2\) para dibujar la) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 350.2 Td (primera l\355nea. Despu\351s un ciclo for dibuja l\355neas nuevas sum\341ndole los desplazamientos en cada vuelta; as\355) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 337.6 Td (salen abanicos, par\341bolas o rejillas.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 323.0 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 323.0 Td (Si preguntan: \277C\363mo dibuja un c\355rculo si usa imageline?:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 332.2 323.0 Td (Porque dibuja puntito por puntito: le pasa el mismo) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 310.4 Td (X e Y como inicio y fin de la l\355nea, y va girando alrededor del centro usando seno \(sin\) y coseno \(cos\) 1440) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 297.8 Td (veces.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 283.2 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 283.2 Td (Si preguntan: \277Por qu\351 usaste $_SESSION en modificar_alumno.php?:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 390.4 283.2 Td (Porque modificar se hace en dos) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 270.6 Td (pasos: primero busc\341s el alumno por ID y guard\341s ese ID en $_SESSION; cuando apret\341s Guardar Cambios, PHP) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 258.0 Td (mira $_SESSION para saber exactamente qu\351 fila actualizar con UPDATE.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 243.4 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 243.4 Td (Si preguntan: \277Qu\351 diferencia hay entre GET y POST?:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 316.9 243.4 Td (GET manda los datos a la vista en la URL \(lo usamos) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 230.8 Td (en pedidos.php para mostrarlo\). POST los manda escondidos adentro de la petici\363n \(lo usamos al registrar o) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 218.2 Td (modificar alumnos porque hay contrase\361as\).) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 203.6 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 203.6 Td (Si preguntan: \277Para qu\351 sirve mysqli_fetch_array dentro del while?:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 378.7 203.6 Td (MySQL te devuelve todas las filas) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 191.0 Td (juntas; mysqli_fetch_array saca una fila por vuelta y el while sigue dando vueltas hasta que ya no quedan m\341s) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 178.4 Td (alumnos.) Tj ET
+BT /F2 9.5 Tf 0.15 0.39 0.92 rg 50.0 163.8 Td (-) Tj ET
+BT /F2 9.5 Tf 0.1 0.15 0.24 rg 60.0 163.8 Td (Si preguntan: \277C\363mo valid\341s la contrase\361a segura?:) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 306.7 163.8 Td (Con 4 preg_match seguidos en validarAlumno\(\): uno) Tj ET
+BT /F1 9.5 Tf 0.2 0.25 0.33 rg 60.0 151.2 Td (revisa min\372sculas /[a-z]/, otro may\372sculas /[A-Z]/, otro n\372meros /[0-9]/ y otro un car\341cter especial.) Tj ET
+0.7 w 0.85 0.88 0.92 RG 46 34 m 549 34 l S
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 46 20 Td (TecnoArte - Gu\355a S\372per Simple de Cada Archivo y Funci\363n) Tj ET
+BT /F1 8.5 Tf 0.45 0.51 0.59 rg 494 20 Td (P\341gina 7 de 7) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000311 00000 n 
+0000009608 00000 n 
+0000009744 00000 n 
+0000018769 00000 n 
+0000018905 00000 n 
+0000026544 00000 n 
+0000026680 00000 n 
+0000033401 00000 n 
+0000033539 00000 n 
+0000040446 00000 n 
+0000040584 00000 n 
+0000047491 00000 n 
+0000047629 00000 n 
+0000055025 00000 n 
+0000055163 00000 n 
+trailer
+<< /Size 19 /Root 18 0 R >>
+startxref
+55213
+%%EOF
