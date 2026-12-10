@@ -95,9 +95,9 @@ trabajo-abregu/
    - Buscar `;extension=gd` y quitar el punto y coma para que quede `extension=gd`.
    - Guardar el archivo.
 3. **Iniciar servicios:** en XAMPP presionar **Start** en **Apache** y **MySQL**.
-4. **Importar la base de datos:**
-   - Entrar a `http://localhost/phpmyadmin`.
-   - Ir a la pestaña **Importar**, elegir `sql/base_datos.sql` y ejecutar.
+4. **Base de datos y tabla automática:**
+   - Una vez configurados los datos de conexión en `php/conexion.php` (con una base creada en MySQL/phpMyAdmin), la tabla `alumnos` se crea automáticamente la primera vez que se accede a cualquier sección de Base de Datos.
+   - *(Opcional)* Si querés cargar también los 3 alumnos de ejemplo, podés importar `sql/base_datos.sql`.
 5. **Abrir el sitio en el navegador:**
    ```text
    http://localhost/trabajo-abregu/index.html
