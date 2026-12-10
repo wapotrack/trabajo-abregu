@@ -11,6 +11,36 @@ $dy2 = isset($_GET["dy2"]) ? trim($_GET["dy2"]) : "0";
 $cantidad = isset($_GET["cantidad"]) ? trim($_GET["cantidad"]) : "26";
 $cruzar = isset($_GET["cruzar"]) ? "1" : "0";
 
+if (isset($_GET["patron"])) {
+    $p = $_GET["patron"];
+    $cruzar = "0";
+    if ($p == "parabola") {
+        $x1 = "20"; $y1 = "20"; $x2 = "20"; $y2 = "400";
+        $dx1 = "0"; $dy1 = "15"; $dx2 = "15"; $dy2 = "0"; $cantidad = "26";
+    } elseif ($p == "abanico") {
+        $x1 = "20"; $y1 = "20"; $x2 = "400"; $y2 = "20";
+        $dx1 = "0"; $dy1 = "0"; $dx2 = "0"; $dy2 = "15"; $cantidad = "26";
+    } elseif ($p == "rejilla") {
+        $x1 = "20"; $y1 = "20"; $x2 = "400"; $y2 = "20";
+        $dx1 = "0"; $dy1 = "20"; $dx2 = "0"; $dy2 = "20"; $cantidad = "20"; $cruzar = "1";
+    } elseif ($p == "reloj") {
+        $x1 = "20"; $y1 = "20"; $x2 = "400"; $y2 = "400";
+        $dx1 = "15"; $dy1 = "0"; $dx2 = "-15"; $dy2 = "0"; $cantidad = "26";
+    } elseif ($p == "piramide") {
+        $x1 = "210"; $y1 = "20"; $x2 = "20"; $y2 = "400";
+        $dx1 = "0"; $dy1 = "0"; $dx2 = "15"; $dy2 = "0"; $cantidad = "26";
+    } elseif ($p == "abanico_inv") {
+        $x1 = "210"; $y1 = "400"; $x2 = "20"; $y2 = "20";
+        $dx1 = "0"; $dy1 = "0"; $dx2 = "15"; $dy2 = "0"; $cantidad = "26";
+    } elseif ($p == "curva_sup") {
+        $x1 = "20"; $y1 = "20"; $x2 = "400"; $y2 = "20";
+        $dx1 = "0"; $dy1 = "15"; $dx2 = "-15"; $dy2 = "0"; $cantidad = "26";
+    } elseif ($p == "curva_inf") {
+        $x1 = "20"; $y1 = "400"; $x2 = "400"; $y2 = "400";
+        $dx1 = "0"; $dy1 = "-15"; $dx2 = "-15"; $dy2 = "0"; $cantidad = "26";
+    }
+}
+
 $patronValido = true;
 
 if (isset($_GET["enviar_patron"])) {
@@ -61,6 +91,7 @@ $cy = isset($_GET["cy"]) && is_numeric($_GET["cy"]) ? intval($_GET["cy"]) : 210;
 $radio = isset($_GET["radio"]) && is_numeric($_GET["radio"]) ? intval($_GET["radio"]) : 25;
 $cantCirculos = isset($_GET["cant_circulos"]) && is_numeric($_GET["cant_circulos"]) ? intval($_GET["cant_circulos"]) : 8;
 $paso = isset($_GET["paso"]) && is_numeric($_GET["paso"]) ? intval($_GET["paso"]) : 18;
+$figura = isset($_GET["figura"]) ? $_GET["figura"] : "circulo";
 
 $credNombre = isset($_GET["cred_nombre"]) && trim($_GET["cred_nombre"]) != "" ? trim($_GET["cred_nombre"]) : "Lucas Fernandez";
 $credDni = isset($_GET["cred_dni"]) && trim($_GET["cred_dni"]) != "" ? trim($_GET["cred_dni"]) : "45123456";
@@ -93,10 +124,14 @@ if (isset($_GET["id_alumno"]) && is_numeric($_GET["id_alumno"])) {
   <h3>1. Generador de Patrones de Lineas</h3>
   <p>
     <b>Patrones de ejemplo:</b>
-    <a href="imagenes.php?x1=20&y1=20&x2=20&y2=400&dx1=0&dy1=15&dx2=15&dy2=0&cantidad=26&enviar_patron=1">Parabola</a> |
-    <a href="imagenes.php?x1=20&y1=20&x2=400&y2=20&dx1=0&dy1=0&dx2=0&dy2=15&cantidad=26&enviar_patron=1">Abanico</a> |
-    <a href="imagenes.php?x1=20&y1=20&x2=400&y2=20&dx1=0&dy1=20&dx2=0&dy2=20&cantidad=20&cruzar=1&enviar_patron=1">Rejilla</a> |
-    <a href="imagenes.php?x1=20&y1=20&x2=400&y2=400&dx1=15&dy1=0&dx2=-15&dy2=0&cantidad=26&enviar_patron=1">Reloj de Arena</a>
+    <a href="imagenes.php?patron=parabola">Parabola</a> |
+    <a href="imagenes.php?patron=abanico">Abanico</a> |
+    <a href="imagenes.php?patron=rejilla">Rejilla</a> |
+    <a href="imagenes.php?patron=reloj">Reloj de Arena</a> |
+    <a href="imagenes.php?patron=piramide">Piramide</a> |
+    <a href="imagenes.php?patron=abanico_inv">Abanico Invertido</a> |
+    <a href="imagenes.php?patron=curva_sup">Curva Superior</a> |
+    <a href="imagenes.php?patron=curva_inf">Curva Inferior</a>
   </p>
 
   <?php
@@ -153,7 +188,7 @@ if (isset($_GET["id_alumno"]) && is_numeric($_GET["id_alumno"])) {
 
   <hr>
 
-  <h3>2. Circulos con Funcion Trigonometrica (sin / cos)</h3>
+  <h3>2. Figuras Geometricas Concentricas (Circulos, Rombos y Triangulos)</h3>
   <form method="get" action="imagenes.php">
     <table border="1" cellpadding="6" cellspacing="0">
       <tr>
@@ -165,18 +200,27 @@ if (isset($_GET["id_alumno"]) && is_numeric($_GET["id_alumno"])) {
       <tr>
         <td>Radio inicial:</td>
         <td><input type="text" name="radio" value="<?php echo $radio; ?>"></td>
-        <td>Cantidad de circulos:</td>
+        <td>Cantidad de figuras:</td>
         <td><input type="text" name="cant_circulos" value="<?php echo $cantCirculos; ?>"></td>
       </tr>
       <tr>
         <td>Incremento de radio:</td>
         <td><input type="text" name="paso" value="<?php echo $paso; ?>"></td>
-        <td colspan="2" align="center"><input type="submit" value="Generar Circulos"></td>
+        <td>Figura:</td>
+        <td>
+          <label><input type="radio" name="figura" value="circulo" <?php if ($figura == "circulo") echo "checked"; ?>> Circulos</label>
+          <label><input type="radio" name="figura" value="rombo" <?php if ($figura == "rombo") echo "checked"; ?>> Rombos</label>
+          <label><input type="radio" name="figura" value="triangulo" <?php if ($figura == "triangulo") echo "checked"; ?>> Triangulos</label>
+          <label><input type="radio" name="figura" value="todas" <?php if ($figura == "todas") echo "checked"; ?>> Combinado</label>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="4" align="center"><input type="submit" value="Generar Figuras"></td>
       </tr>
     </table>
   </form>
 
-  <p><img border="1" alt="Circulos GD" src="generar_circulos.php?cx=<?php echo $cx; ?>&cy=<?php echo $cy; ?>&radio=<?php echo $radio; ?>&cantidad=<?php echo $cantCirculos; ?>&paso=<?php echo $paso; ?>"></p>
+  <p><img border="1" alt="Figuras GD" src="generar_circulos.php?cx=<?php echo $cx; ?>&cy=<?php echo $cy; ?>&radio=<?php echo $radio; ?>&cantidad=<?php echo $cantCirculos; ?>&paso=<?php echo $paso; ?>&figura=<?php echo $figura; ?>"></p>
 
   <hr>
 
