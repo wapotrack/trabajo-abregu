@@ -61,9 +61,9 @@
         <td><label for="gaseosa">Tipo de gaseosa:</label></td>
         <td>
           <select id="gaseosa" name="gaseosa">
-            <option value="Jamaica">Jamaica</option>
+            <option value="Jamaica">Coca</option>
             <option value="Limon">Limon</option>
-            <option value="Tamarindo">Tamarindo</option>
+            <option value="Fanta">Fanta</option>
           </select>
         </td>
       </tr>
