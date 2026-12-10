@@ -29,15 +29,6 @@ if (isset($_GET["patron"])) {
     } elseif ($p == "piramide") {
         $x1 = "210"; $y1 = "20"; $x2 = "20"; $y2 = "400";
         $dx1 = "0"; $dy1 = "0"; $dx2 = "15"; $dy2 = "0"; $cantidad = "26";
-    } elseif ($p == "abanico_inv") {
-        $x1 = "210"; $y1 = "400"; $x2 = "20"; $y2 = "20";
-        $dx1 = "0"; $dy1 = "0"; $dx2 = "15"; $dy2 = "0"; $cantidad = "26";
-    } elseif ($p == "curva_sup") {
-        $x1 = "20"; $y1 = "20"; $x2 = "400"; $y2 = "20";
-        $dx1 = "0"; $dy1 = "15"; $dx2 = "-15"; $dy2 = "0"; $cantidad = "26";
-    } elseif ($p == "curva_inf") {
-        $x1 = "20"; $y1 = "400"; $x2 = "400"; $y2 = "400";
-        $dx1 = "0"; $dy1 = "-15"; $dx2 = "-15"; $dy2 = "0"; $cantidad = "26";
     }
 }
 
@@ -129,9 +120,6 @@ if (isset($_GET["id_alumno"]) && is_numeric($_GET["id_alumno"])) {
     <a href="imagenes.php?patron=rejilla">Rejilla</a> |
     <a href="imagenes.php?patron=reloj">Reloj de Arena</a> |
     <a href="imagenes.php?patron=piramide">Piramide</a> |
-    <a href="imagenes.php?patron=abanico_inv">Abanico Invertido</a> |
-    <a href="imagenes.php?patron=curva_sup">Curva Superior</a> |
-    <a href="imagenes.php?patron=curva_inf">Curva Inferior</a>
   </p>
 
   <?php
@@ -211,7 +199,7 @@ if (isset($_GET["id_alumno"]) && is_numeric($_GET["id_alumno"])) {
           <label><input type="radio" name="figura" value="circulo" <?php if ($figura == "circulo") echo "checked"; ?>> Circulos</label>
           <label><input type="radio" name="figura" value="rombo" <?php if ($figura == "rombo") echo "checked"; ?>> Rombos</label>
           <label><input type="radio" name="figura" value="triangulo" <?php if ($figura == "triangulo") echo "checked"; ?>> Triangulos</label>
-          <label><input type="radio" name="figura" value="todas" <?php if ($figura == "todas") echo "checked"; ?>> Combinado</label>
+
         </td>
       </tr>
       <tr>
